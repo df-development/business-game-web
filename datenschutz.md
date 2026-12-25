@@ -28,7 +28,7 @@ Der Spielstand bleibt gespeichert, bis du ihn oder die App löschst. Sicherst du
 
 **Nachrichten an mich:** Schreibst du mir eine E-Mail, verarbeite ich deine Adresse und den Inhalt, um dir zu antworten. Rechtsgrundlage: Art. 6 Abs. 1 lit. b oder lit. f DSGVO. Ich lösche die Nachrichten, wenn sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen. Mein Postfach liegt bei lima-city (TrafficPlex GmbH, Bremen).
 
-**Käufe:** Kaufst du Booster, wickelt Apple die Zahlung ab. Das Spiel erhält von Apple eine Kaufbestätigung, zum Beispiel mit Produkt, Zeitpunkt und Transaktionsnummer, und schreibt dir die Booster auf dem Gerät gut. Mir stellt Apple Verkaufsberichte ohne deinen Namen und deine Zahlungsdaten bereit. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, für steuerliche Aufbewahrung Art. 6 Abs. 1 lit. c DSGVO.
+**Käufe:** Kaufst du Booster, wickelt Apple die Zahlung ab. Das Spiel erhält von Apple eine Kaufbestätigung, zum Beispiel mit Produkt, Zeitpunkt und Transaktionsnummer, schreibt dir die Booster auf dem Gerät gut und merkt sich dort die Transaktionsnummer, damit kein Kauf doppelt zählt. Mir stellt Apple Verkaufsberichte ohne deinen Namen und deine Zahlungsdaten bereit. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, für steuerliche Aufbewahrung Art. 6 Abs. 1 lit. c DSGVO.
 
 **Absturzberichte:** Hast du in den Geräteeinstellungen erlaubt, Analysedaten mit App-Entwicklern zu teilen, stellt mir Apple Absturzberichte und Nutzungsstatistiken bereit. Ich nutze sie nur, um Fehler zu beheben. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
 
@@ -82,7 +82,7 @@ The saved game is kept until you delete it or the app. If you back up your devic
 
 **Messages to me:** if you send me an email, I process your address and the content to reply to you. Legal basis: Art. 6(1)(b) or (f) GDPR. I delete messages when they are no longer needed and no statutory retention duties apply. My mailbox is hosted by lima-city (TrafficPlex GmbH, Bremen, Germany).
 
-**Purchases:** if you buy boosters, Apple handles the payment. The game receives a purchase confirmation from Apple, for example with product, time and transaction number, and credits the boosters on your device. Apple gives me sales reports without your name and payment details. Legal basis: Art. 6(1)(b) GDPR, and Art. 6(1)(c) GDPR for tax retention duties.
+**Purchases:** if you buy boosters, Apple handles the payment. The game receives a purchase confirmation from Apple, for example with product, time and transaction number, credits the boosters on your device and keeps the transaction number there so that no purchase counts twice. Apple gives me sales reports without your name and payment details. Legal basis: Art. 6(1)(b) GDPR, and Art. 6(1)(c) GDPR for tax retention duties.
 
 **Crash reports:** if you have allowed sharing analytics with app developers in your device settings, Apple provides me with crash reports and usage statistics. I only use them to fix problems. Legal basis: Art. 6(1)(f) GDPR.
 
