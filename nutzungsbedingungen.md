@@ -9,7 +9,7 @@ permalink: /nutzungsbedingungen/
 
 ## 1. Anbieter und Geltung
 
-Anbieter ist Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, [info@df-development.de](mailto:info@df-development.de). Diese Bedingungen gelten für die Nutzung des Spiels. Du musst mindestens <mark>OFFEN: Mindestalter</mark> Jahre alt sein.
+Anbieter ist Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, [info@df-development.de](mailto:info@df-development.de). Diese Bedingungen gelten für die Nutzung des Spiels. Du musst mindestens 16 Jahre alt sein.
 
 ## 2. Kosten und Booster
 
@@ -57,7 +57,7 @@ Last updated: 25 December 2026. The German version is authoritative. <mark>Draft
 
 ## 1. Provider and scope
 
-The provider is Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, Germany, [info@df-development.de](mailto:info@df-development.de). These terms apply to the use of the game. You must be at least <mark>OPEN: minimum age</mark> years old.
+The provider is Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, Germany, [info@df-development.de](mailto:info@df-development.de). These terms apply to the use of the game. You must be at least 16 years old.
 
 ## 2. Costs and boosters
 

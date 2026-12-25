@@ -51,7 +51,7 @@ Eine Nachricht an [info@df-development.de](mailto:info@df-development.de) genüg
 
 ## 7. Pflichtangaben und Mindestalter
 
-Du musst mir keine Daten geben, um zu spielen. Das Spiel richtet sich an Personen ab <mark>OFFEN: Mindestalter</mark> Jahren. Eine automatisierte Entscheidung mit rechtlicher Wirkung (Art. 22 DSGVO) findet nicht statt.
+Du musst mir keine Daten geben, um zu spielen. Das Spiel richtet sich an Personen ab 16 Jahren. Eine automatisierte Entscheidung mit rechtlicher Wirkung (Art. 22 DSGVO) findet nicht statt.
 
 ---
 
@@ -105,6 +105,6 @@ A message to [info@df-development.de](mailto:info@df-development.de) is enough. 
 
 ## 7. Required data and minimum age
 
-You do not have to give me any data to play. The game is intended for people aged <mark>OPEN: minimum age</mark> and over. There is no automated decision-making with legal effect (Art. 22 GDPR).
+You do not have to give me any data to play. The game is intended for people aged 16 and over. There is no automated decision-making with legal effect (Art. 22 GDPR).
 
 </div>
