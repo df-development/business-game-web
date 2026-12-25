@@ -11,17 +11,17 @@ permalink: /nutzungsbedingungen/
 
 Anbieter ist Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, [info@df-development.de](mailto:info@df-development.de). Diese Bedingungen gelten für die Nutzung des Spiels. Du musst mindestens 16 Jahre alt sein.
 
-## 2. Kosten und Booster
+## 2. Kosten und Käufe
 
-Das Spiel ist kostenlos. Booster überspringen Wartezeit im Spiel. Du bekommst sie im Spiel und kannst zusätzliche kaufen, nötig ist das nicht. Den Preis siehst du vor dem Kauf.
+Das Spiel ist kostenlos. Booster überspringen Wartezeit im Spiel. Du bekommst sie im Spiel und kannst zusätzliche kaufen. Außerdem kannst du einmalig freischalten, dass du mehrere Firmen gleichzeitig führst. Diese Freischaltung ist kein Abo und wird nicht verbraucht. Nötig sind die Käufe nicht. Den Preis siehst du vor dem Kauf.
 
 Käufe laufen über den In-App-Kauf von Apple und werden über dein Apple-Konto bezahlt. Rechnung und Erstattung wickelt Apple ab, eine Erstattung beantragst du unter [reportaproblem.apple.com](https://reportaproblem.apple.com). Bist du minderjährig, brauchst du für Käufe die Zustimmung deiner Eltern. Deine gesetzlichen Rechte, zum Beispiel auf Widerruf oder bei Mängeln, bleiben unberührt.
 
-Spielgeld und Booster gelten nur im Spiel. Sie können nicht ausgezahlt oder auf andere übertragen werden.
+Spielgeld, Booster und die Freischaltung gelten nur im Spiel. Sie können nicht ausgezahlt oder auf andere übertragen werden.
 
 ## 3. Spielstand
 
-Dein Spielstand wird nur auf deinem Gerät gespeichert. Löschst du die App oder verlierst du das Gerät, kann ich ihn nicht wiederherstellen. Das gilt auch für gekaufte Booster, die du noch nicht eingesetzt hast.
+Dein Spielstand wird nur auf deinem Gerät gespeichert. Löschst du die App oder verlierst du das Gerät, kann ich ihn nicht wiederherstellen. Das gilt auch für gekaufte Booster, die du noch nicht eingesetzt hast. Die Freischaltung für mehrere Firmen kannst du dagegen mit demselben Apple-Konto über „Käufe wiederherstellen“ zurückholen, auch auf einem neuen Gerät.
 
 ## 4. Nutzungsrecht
 
@@ -59,17 +59,17 @@ Last updated: 25 December 2026. The German version is authoritative. <mark>Draft
 
 The provider is Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, Germany, [info@df-development.de](mailto:info@df-development.de). These terms apply to the use of the game. You must be at least 16 years old.
 
-## 2. Costs and boosters
+## 2. Costs and purchases
 
-The game is free. Boosters skip waiting time in the game. You receive them in the game and can buy more, but you do not have to. The price is shown before you buy.
+The game is free. Boosters skip waiting time in the game. You receive them in the game and can buy more. You can also make a one-time purchase that lets you run several companies at once. It is not a subscription and is not used up. You do not have to buy anything. The price is shown before you buy.
 
 Purchases use Apple's in-app purchase and are paid through your Apple account. Apple handles invoices and refunds; request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you are a minor, you need your parents' consent for purchases. Your statutory rights, for example to withdraw or in case of defects, remain unaffected.
 
-Game money and boosters are only valid in the game. They cannot be paid out or transferred to others.
+Game money, boosters and the unlock for several companies are only valid in the game. They cannot be paid out or transferred to others.
 
 ## 3. Saved game
 
-Your saved game is stored only on your device. If you delete the app or lose the device, I cannot restore it. This also applies to purchased boosters you have not used yet.
+Your saved game is stored only on your device. If you delete the app or lose the device, I cannot restore it. This also applies to purchased boosters you have not used yet. The unlock for several companies, however, can be brought back with the same Apple account through “Restore purchases”, also on a new device.
 
 ## 4. Right of use
 

@@ -23,7 +23,15 @@ Ein Booster überspringt Wartezeit. Du bekommst Booster im Spiel und kannst zus�
 
 ## Mein Kauf ist nicht angekommen, oder ich möchte mein Geld zurück
 
-Schließe das Spiel ganz und öffne es mit Internetverbindung neu. Fehlt der Booster weiterhin, schreib mir. Erstattungen beantragst du bei Apple unter [reportaproblem.apple.com](https://reportaproblem.apple.com), denn Apple wickelt die Zahlung ab.
+Schließe das Spiel ganz und öffne es mit Internetverbindung neu. Fehlt der Kauf weiterhin, schreib mir. Erstattungen beantragst du bei Apple unter [reportaproblem.apple.com](https://reportaproblem.apple.com), denn Apple wickelt die Zahlung ab.
+
+## Neues Gerät oder App neu installiert: Sind meine Käufe weg?
+
+Die Freischaltung **Mehrere Firmen gleichzeitig** bekommst du zurück: Tippe im Spiel auf **Käufe wiederherstellen** und nutze dasselbe Apple-Konto wie beim Kauf. Gekaufte Booster lassen sich nicht wiederherstellen.
+
+## Was passiert, wenn ich eine Firma schließe?
+
+Die Firma und ihr Fortschritt werden für immer gelöscht. Gekaufte Booster und die Freischaltung behältst du.
 
 ## Ist die Börse im Spiel echt?
 
@@ -59,7 +67,15 @@ A booster skips waiting time. You receive boosters in the game and can buy more.
 
 ## My purchase did not arrive, or I want a refund
 
-Close the game completely and open it again with an internet connection. If the booster is still missing, write to me. Request refunds from Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com), because Apple handles the payment.
+Close the game completely and open it again with an internet connection. If the purchase is still missing, write to me. Request refunds from Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com), because Apple handles the payment.
+
+## New device or app reinstalled: are my purchases gone?
+
+You get the unlock **Several companies at once** back: tap **Restore purchases** in the game and use the same Apple account as for the purchase. Purchased boosters cannot be restored.
+
+## What happens when I close a company?
+
+The company and its progress are deleted for good. You keep purchased boosters and the unlock.
 
 ## Is the stock exchange in the game real?
 

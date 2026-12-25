@@ -18,7 +18,7 @@ Du spielst ohne Konto. Dein Spielstand bleibt auf deinem Gerät und wird nicht a
 
 ## 3. Was auf deinem Gerät gespeichert wird
 
-**Spielstand:** der Name, den du deiner Firma gibst, und dein Spielfortschritt, zum Beispiel Kontostand, Mitarbeiter, Aufträge, Aktien im Spiel und Booster. Ohne diese Speicherung funktioniert das Spiel nicht, sie ist technisch erforderlich (§ 25 Abs. 2 TDDDG).
+**Spielstand:** die Namen, die du deinen Firmen gibst, und dein Spielfortschritt, zum Beispiel Kontostand, Mitarbeiter, Aufträge, Aktien im Spiel, Booster und Käufe. Ohne diese Speicherung funktioniert das Spiel nicht, sie ist technisch erforderlich (§ 25 Abs. 2 TDDDG).
 
 **Erinnerungen:** Mit deiner Erlaubnis zeigt das Spiel eine Mitteilung, wenn zum Beispiel ein Auftrag fertig ist. Die Mitteilungen werden auf dem Gerät selbst geplant und nicht über einen Server verschickt. Du kannst die Erlaubnis jederzeit in den Geräteeinstellungen widerrufen.
 
@@ -28,7 +28,7 @@ Der Spielstand bleibt gespeichert, bis du ihn oder die App löschst. Sicherst du
 
 **Nachrichten an mich:** Schreibst du mir eine E-Mail, verarbeite ich deine Adresse und den Inhalt, um dir zu antworten. Rechtsgrundlage: Art. 6 Abs. 1 lit. b oder lit. f DSGVO. Ich lösche die Nachrichten, wenn sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen. Mein Postfach liegt bei lima-city (TrafficPlex GmbH, Bremen).
 
-**Käufe:** Kaufst du Booster, wickelt Apple die Zahlung ab. Das Spiel erhält von Apple eine Kaufbestätigung, zum Beispiel mit Produkt, Zeitpunkt und Transaktionsnummer, schreibt dir die Booster auf dem Gerät gut und merkt sich dort die Transaktionsnummer, damit kein Kauf doppelt zählt. Mir stellt Apple Verkaufsberichte ohne deinen Namen und deine Zahlungsdaten bereit. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, für steuerliche Aufbewahrung Art. 6 Abs. 1 lit. c DSGVO.
+**Käufe:** Kaufst du etwas im Spiel, wickelt Apple die Zahlung ab. Das Spiel erhält von Apple eine Kaufbestätigung, zum Beispiel mit Produkt, Zeitpunkt und Transaktionsnummer, schreibt dir den Kauf auf dem Gerät gut und merkt sich dort die Transaktionsnummer, damit kein Kauf doppelt zählt. Stellst du Käufe wieder her, fragt das Spiel sie bei Apple ab. Mir stellt Apple Verkaufsberichte ohne deinen Namen und deine Zahlungsdaten bereit. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, für steuerliche Aufbewahrung Art. 6 Abs. 1 lit. c DSGVO.
 
 **Absturzberichte:** Hast du in den Geräteeinstellungen erlaubt, Analysedaten mit App-Entwicklern zu teilen, stellt mir Apple Absturzberichte und Nutzungsstatistiken bereit. Ich nutze sie nur, um Fehler zu beheben. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
 
@@ -72,7 +72,7 @@ You play without an account. Your saved game stays on your device and is not sen
 
 ## 3. What is stored on your device
 
-**Saved game:** the name you give your company and your progress, for example balance, staff, projects, in-game shares and boosters. The game does not work without this storage; it is technically necessary (section 25(2) TDDDG).
+**Saved game:** the names you give your companies and your progress, for example balance, staff, projects, in-game shares, boosters and purchases. The game does not work without this storage; it is technically necessary (section 25(2) TDDDG).
 
 **Reminders:** with your permission the game shows a notification, for example when a project is finished. Notifications are planned on the device itself and not sent through a server. You can withdraw the permission in your device settings at any time.
 
@@ -82,7 +82,7 @@ The saved game is kept until you delete it or the app. If you back up your devic
 
 **Messages to me:** if you send me an email, I process your address and the content to reply to you. Legal basis: Art. 6(1)(b) or (f) GDPR. I delete messages when they are no longer needed and no statutory retention duties apply. My mailbox is hosted by lima-city (TrafficPlex GmbH, Bremen, Germany).
 
-**Purchases:** if you buy boosters, Apple handles the payment. The game receives a purchase confirmation from Apple, for example with product, time and transaction number, credits the boosters on your device and keeps the transaction number there so that no purchase counts twice. Apple gives me sales reports without your name and payment details. Legal basis: Art. 6(1)(b) GDPR, and Art. 6(1)(c) GDPR for tax retention duties.
+**Purchases:** if you buy something in the game, Apple handles the payment. The game receives a purchase confirmation from Apple, for example with product, time and transaction number, credits the purchase on your device and keeps the transaction number there so that no purchase counts twice. If you restore purchases, the game asks Apple for them. Apple gives me sales reports without your name and payment details. Legal basis: Art. 6(1)(b) GDPR, and Art. 6(1)(c) GDPR for tax retention duties.
 
 **Crash reports:** if you have allowed sharing analytics with app developers in your device settings, Apple provides me with crash reports and usage statistics. I only use them to fix problems. Legal basis: Art. 6(1)(f) GDPR.
 

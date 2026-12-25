@@ -23,9 +23,9 @@ The legal notice (Impressum) is the one on df-development.de, as for Animal Keep
 
 ## When the game changes, change the texts
 
-The texts assume: saves only on the device, no account, no server, boosters sold through Apple's in-app purchase without
-a third-party purchase service, and a stock exchange with fictional shares and game money. Last compared with the game on
-25 December 2026 (`business-game`, commit `adb9eb7`).
+The texts assume: saves only on the device, no account, no server, boosters and the one-time unlock for several companies sold
+through Apple's in-app purchase without a third-party purchase service, and a stock exchange with fictional shares and game money. Last compared with the game on
+25 December 2026 (`business-game`, commit `ce07bd9`).
 
 | Change in the game | Texts |
 | --- | --- |
