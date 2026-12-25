@@ -15,7 +15,7 @@ The legal notice (Impressum) is the one on df-development.de, as for Animal Keep
 
 ## Before publishing
 
-- [ ] Fill in everything marked `<mark>`: email provider. Then remove the draft marks. `grep -rn "<mark>" *.md`
+- [ ] Remove the draft marks: `grep -rn "<mark>" *.md`
 - [ ] Have the purchase and withdrawal rules in the terms checked by a lawyer
 - [ ] Confirm the final name of the game
 - [ ] Check that the texts still match the game (see below)
