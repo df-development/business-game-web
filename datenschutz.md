@@ -37,6 +37,7 @@ Der Spielstand bleibt gespeichert, bis du ihn oder die App löschst. Sicherst du
 ## 5. Empfänger und Dienstleister
 
 - **Apple** (App Store, In-App-Käufe, TestFlight): Für den Download, die Zahlung und die Verwaltung deines Apple-Kontos ist Apple selbst verantwortlich. Es gelten die [Datenschutzhinweise von Apple](https://www.apple.com/legal/privacy/).
+- **Expo** (650 Industries, Inc., USA; App-Updates): Das Spiel sucht beim Start nach Updates. Dabei werden deine IP-Adresse und eine zufällige Installationskennung übertragen, nicht dein Spielstand. Startet die App nach einem Update nicht, werden zusätzlich die Fehlermeldung und die Kennung des Updates übertragen, damit ich den Fehler beheben kann. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO, mein Interesse ist ein sicheres und fehlerfreies Spiel. Grundlage der Übermittlung sind das EU-U.S. Data Privacy Framework, für das Expo nach eigenen Angaben zertifiziert ist, und EU-Standardvertragsklauseln.
 - **GitHub Pages** (GitHub, Inc., USA; Webseiten des Spiels): Beim Aufruf wird deine IP-Adresse an GitHub übertragen und dort zu Sicherheitszwecken gespeichert. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO. Grundlage der Übermittlung ist das EU-U.S. Data Privacy Framework, für das GitHub nach eigenen Angaben zertifiziert ist. Es gilt die [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
 Ich verkaufe keine Daten. An Behörden gebe ich Daten nur weiter, wenn ich gesetzlich dazu verpflichtet bin.
@@ -91,6 +92,7 @@ The saved game is kept until you delete it or the app. If you back up your devic
 ## 5. Recipients and service providers
 
 - **Apple** (App Store, in-app purchases, TestFlight): Apple itself is responsible for the download, payment and managing your Apple account. See [Apple's privacy information](https://www.apple.com/legal/privacy/).
+- **Expo** (650 Industries, Inc., USA; app updates): the game checks for updates when it starts. This transmits your IP address and a random installation ID, but not your saved game. If the app fails to start after an update, the error message and the update's ID are also sent so that I can fix the problem. Legal basis: Art. 6(1)(f) GDPR, my interest being a secure and working game. The transfer is based on the EU-U.S. Data Privacy Framework, for which Expo states it is certified, and on EU standard contractual clauses.
 - **GitHub Pages** (GitHub, Inc., USA; the game's web pages): opening a page transmits your IP address to GitHub, where it is stored for security purposes. Legal basis: Art. 6(1)(f) GDPR. The transfer is based on the EU-U.S. Data Privacy Framework, for which GitHub states it is certified. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 I do not sell data. I only pass data to authorities where the law requires it.

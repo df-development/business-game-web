@@ -22,14 +22,13 @@ Every page has German first and English below, under `#english`, for example `/d
 
 ## When the game changes, change the texts
 
-The texts assume: saves only on the device, no account, no server, boosters and the one-time unlock for several companies sold
+The texts assume: saves only on the device, no account, no server of our own, updates through Expo, boosters and the one-time unlock for several companies sold
 through Apple's in-app purchase without a third-party purchase service, and a stock exchange with fictional shares and game money. Last compared with the game on
 26 December 2026 (`business-game`, commit `591b82e`).
 
 | Change in the game | Texts |
 | --- | --- |
 | A purchase service such as RevenueCat, or checking receipts on a server | Privacy: provider as recipient, purchase data |
-| Over-the-air updates (`expo-updates` is installed, but has no update address yet) | Privacy: Expo as recipient, as in `animal-keeper-web` |
 | Accounts, cloud saves or a server | Privacy: account data, provider, storage period, deletion. Terms: account |
 | Android release | Privacy: Google as recipient. Terms and support: purchases and refunds through Google Play |
 | Analytics, crash reporting or ads | Privacy: provider and legal basis, consent |
