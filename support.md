@@ -7,7 +7,7 @@ permalink: /support/
 
 *[English version below](#english)*
 
-Fragen, Probleme oder Ideen zum Spiel **{{ site.title }}**? Schreib mir an [info@df-development.de](mailto:info@df-development.de?subject={{ site.title | uri_escape }}). Bei technischen Problemen helfen mir dein Handymodell, die Version des Betriebssystems und eine kurze Beschreibung.
+Fragen, Probleme oder Ideen zum Spiel **{{ site.title }}**? Schreib mir an [apps@df-development.de](mailto:apps@df-development.de?subject={{ site.title | uri_escape }}). Bei technischen Problemen helfen mir dein Handymodell, die Version des Betriebssystems und eine kurze Beschreibung.
 
 ## Wo wird mein Spielstand gespeichert?
 
@@ -55,7 +55,7 @@ Lösche die App von deinem Gerät. Damit ist auch der Spielstand gelöscht. Eine
 
 # {{ site.title }}: Help and contact
 
-Questions, problems or ideas about the game **{{ site.title }}**? Write to [info@df-development.de](mailto:info@df-development.de?subject={{ site.title | uri_escape }}). For technical problems, please include your phone model, the version of its operating system and a short description.
+Questions, problems or ideas about the game **{{ site.title }}**? Write to [apps@df-development.de](mailto:apps@df-development.de?subject={{ site.title | uri_escape }}). For technical problems, please include your phone model, the version of its operating system and a short description.
 
 ## Where is my saved game stored?
 

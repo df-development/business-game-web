@@ -10,7 +10,7 @@ permalink: /datenschutz/
 ## 1. Verantwortlicher
 
 Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, Deutschland
-E-Mail: [info@df-development.de](mailto:info@df-development.de)
+E-Mail: [apps@df-development.de](mailto:apps@df-development.de)
 
 ## 2. Das Wichtigste in Kürze
 
@@ -48,7 +48,7 @@ Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Vera
 
 **Widerspruch:** Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO).
 
-Eine Nachricht an [info@df-development.de](mailto:info@df-development.de) genügt. Du kannst dich außerdem bei einer Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+Eine Nachricht an [apps@df-development.de](mailto:apps@df-development.de) genügt. Du kannst dich außerdem bei einer Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
 
 ## 7. Pflichtangaben und Mindestalter
 
@@ -65,7 +65,7 @@ Last updated: 26 December 2026. The German version is authoritative.
 ## 1. Controller
 
 Daniel Fechner (df-development), Georg-Pfahler-Straße 8, 88453 Erolzheim, Germany
-Email: [info@df-development.de](mailto:info@df-development.de)
+Email: [apps@df-development.de](mailto:apps@df-development.de)
 
 ## 2. In short
 
@@ -103,7 +103,7 @@ You have the right of access, rectification, erasure, restriction of processing 
 
 **Objection:** you can object at any time, on grounds relating to your particular situation, to processing based on Art. 6(1)(f) GDPR (Art. 21 GDPR).
 
-A message to [info@df-development.de](mailto:info@df-development.de) is enough. You can also complain to a supervisory authority, for example the data protection commissioner of Baden-Württemberg, Germany.
+A message to [apps@df-development.de](mailto:apps@df-development.de) is enough. You can also complain to a supervisory authority, for example the data protection commissioner of Baden-Württemberg, Germany.
 
 ## 7. Required data and minimum age
 
