@@ -5,7 +5,7 @@ permalink: /nutzungsbedingungen/
 ---
 # Nutzungsbedingungen für das Spiel {{ site.title }}
 
-*[English version below](#english)* · Stand: 25. Dezember 2026 · <mark>Entwurf</mark>
+*[English version below](#english)* · Stand: 26. Dezember 2026
 
 ## 1. Anbieter und Geltung
 
@@ -53,7 +53,7 @@ Es gilt deutsches Recht. Zwingende Verbraucherschutzvorschriften des Landes, in 
 
 # Terms of use for the game {{ site.title }}
 
-Last updated: 25 December 2026. The German version is authoritative. <mark>Draft</mark>
+Last updated: 26 December 2026. The German version is authoritative.
 
 ## 1. Provider and scope
 

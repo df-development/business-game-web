@@ -17,6 +17,10 @@ Nur auf deinem Gerät. Es gibt kein Konto, und ich habe keinen Zugriff auf deine
 
 Erlaube Mitteilungen in den Einstellungen deines Handys, in den App-Einstellungen von {{ site.title }}. Das Spiel fragt danach, sobald es zum ersten Mal etwas zu warten gibt. Es funktioniert auch ohne Erinnerungen.
 
+## Wie schalte ich den Ton aus?
+
+Tippe im Spiel unter **Konto** auf **Ton ist an**. Außerdem bleibt das Spiel still, wenn dein iPhone stummgeschaltet ist.
+
 ## Was machen Booster?
 
 Ein Booster überspringt Wartezeit. Du bekommst Booster im Spiel und kannst zusätzliche kaufen. Glück und bessere Bewerber gibt es nicht zu kaufen.
@@ -60,6 +64,10 @@ Only on your device. There is no account, and I have no access to your saved gam
 ## I do not get reminders
 
 Allow notifications in your phone's settings, in the app settings of {{ site.title }}. The game asks for this the first time there is something to wait for. It also works without reminders.
+
+## How do I turn off the sound?
+
+Tap **Sound is on** under **Money** in the game. The game also stays quiet when your iPhone is muted.
 
 ## What do boosters do?
 

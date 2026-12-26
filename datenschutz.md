@@ -5,7 +5,7 @@ permalink: /datenschutz/
 ---
 # Datenschutzerklärung für das Spiel {{ site.title }}
 
-*[English version below](#english)* · Stand: 25. Dezember 2026 · <mark>Entwurf</mark>
+*[English version below](#english)* · Stand: 26. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -18,7 +18,7 @@ Du spielst ohne Konto. Dein Spielstand bleibt auf deinem Gerät und wird nicht a
 
 ## 3. Was auf deinem Gerät gespeichert wird
 
-**Spielstand:** die Namen, die du deinen Firmen gibst, und dein Spielfortschritt, zum Beispiel Kontostand, Mitarbeiter, Aufträge, Aktien im Spiel, Booster und Käufe. Ohne diese Speicherung funktioniert das Spiel nicht, sie ist technisch erforderlich (§ 25 Abs. 2 TDDDG).
+**Spielstand:** die Namen, die du deinen Firmen gibst, und dein Spielfortschritt, zum Beispiel Kontostand, Mitarbeiter, Aufträge, Aktien im Spiel, Booster und Käufe, sowie die Toneinstellung. Ohne diese Speicherung funktioniert das Spiel nicht, sie ist technisch erforderlich (§ 25 Abs. 2 TDDDG).
 
 **Erinnerungen:** Mit deiner Erlaubnis zeigt das Spiel eine Mitteilung, wenn zum Beispiel ein Auftrag fertig ist. Die Mitteilungen werden auf dem Gerät selbst geplant und nicht über einen Server verschickt. Du kannst die Erlaubnis jederzeit in den Geräteeinstellungen widerrufen.
 
@@ -59,7 +59,7 @@ Du musst mir keine Daten geben, um zu spielen. Das Spiel richtet sich an Persone
 
 # Privacy policy for the game {{ site.title }}
 
-Last updated: 25 December 2026. The German version is authoritative. <mark>Draft</mark>
+Last updated: 26 December 2026. The German version is authoritative.
 
 ## 1. Controller
 
@@ -72,7 +72,7 @@ You play without an account. Your saved game stays on your device and is not sen
 
 ## 3. What is stored on your device
 
-**Saved game:** the names you give your companies and your progress, for example balance, staff, projects, in-game shares, boosters and purchases. The game does not work without this storage; it is technically necessary (section 25(2) TDDDG).
+**Saved game:** the names you give your companies and your progress, for example balance, staff, projects, in-game shares, boosters and purchases, and the sound setting. The game does not work without this storage; it is technically necessary (section 25(2) TDDDG).
 
 **Reminders:** with your permission the game shows a notification, for example when a project is finished. Notifications are planned on the device itself and not sent through a server. You can withdraw the permission in your device settings at any time.
 
